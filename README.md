@@ -10,3 +10,9 @@ welcome to GitHub.  I am a Webdeveloper. My journey in tech has equipped me with
 
 ### Languages
 - TypeScript, Node.js, Python, HTML, CSS
+
+## text editor
+visual studio code
+
+## Education
+computer engineer
